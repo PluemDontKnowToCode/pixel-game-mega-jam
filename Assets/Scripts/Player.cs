@@ -1,6 +1,6 @@
 using UnityEngine;
 //Just a charactor who look forward only
-public class Player : MonoBehaviour
+public class Player : Singleton<Player>
 {
     [Header("Animator")]
     Animator anim;
@@ -11,19 +11,31 @@ public class Player : MonoBehaviour
 
     Stat Health;
     Stat Speed;
-    
     [SerializeField] float health;
     [SerializeField] float moveSpeed;
-    enum State
+    public Transform rotatePoint;
+    public enum State
     {
         IDLE,
         WALKING,
         SWORDPLANTED,
         AIRBORNE,
         DEATH
-
     }
-    State currentState = State.IDLE;
+    State currentState;
+    
+    public State CurrentState
+    {
+        get
+        {
+            return currentState;
+        }
+        set
+        {
+            currentState = value;
+            Debug.Log($"Player Current State: {currentState}");
+        }
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -37,12 +49,31 @@ public class Player : MonoBehaviour
 
         anim.SetFloat(Float_HP, Health.CurrentStat);
     }
-
+    
     // Update is called once per frame
     void Update()
     {
-        if(currentState == State.WALKING)
-            Move();
+        switch(currentState)
+        {
+            case State.WALKING:
+                Move();
+                break;
+            case State.SWORDPLANTED:
+                Rotate();
+                break;
+        }
+            
+    }
+    void Rotate()
+    {
+
+        Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        mousePosition.z = 0;
+
+        Vector3 direction = mousePosition - rotatePoint.position;
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+
+        rotatePoint.rotation = Quaternion.Euler(0,0, angle + 90);
     }
     void Move()
     {
