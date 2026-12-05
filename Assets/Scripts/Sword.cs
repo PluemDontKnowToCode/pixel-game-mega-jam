@@ -27,10 +27,20 @@ public class Sword : Singleton<Sword>
 
         if(isClicked && IsGrounded())
         {
+            //Plant Sword On Ground
             Debug.Log("Touch Ground");
             Player.instance.CurrentState = Player.State.SWORDPLANTED;
             Player.instance.rotatePoint.position = lockPos;
             Player.instance.transform.parent = Player.instance.rotatePoint;
+        }
+        else if(isClicked && !IsGrounded())
+        {
+            //Attack
+        }
+        else if(!isClicked && Player.instance.CurrentState == Player.State.SWORDPLANTED)
+        {
+            Player.instance.CurrentState = Player.State.AIRBORNE;
+
         }
         else
         {
@@ -57,7 +67,11 @@ public class Sword : Singleton<Sword>
     {
         if(other.TryGetComponent<Enemy>(out Enemy enemy))
         {
-            
+            Debug.Log("Touch Enemy");
+            if(Input.GetMouseButtonDown(0))
+            {
+                enemy.TakeDamage(Player.instance.Attack.CurrentStat);
+            }
         }
        
     }

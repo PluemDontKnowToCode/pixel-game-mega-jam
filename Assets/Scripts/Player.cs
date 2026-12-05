@@ -1,18 +1,33 @@
 using UnityEngine;
 //Just a charactor who look forward only
-public class Player : Singleton<Player>
+public class Player : CharacterClass
 {
+    private static Player _instance;
+
+    public static Player instance
+    {
+        get
+        {
+            if(_instance == null)
+            {
+                _instance = GameObject.FindObjectOfType<Player>();
+            }
+
+            return _instance;
+        }
+    }
     [Header("Animator")]
     Animator anim;
-    [SerializeField] private string Bool_Walk = "IsWalking"; 
-    [SerializeField] private string Float_HP = "HP";
+    private string Bool_Walk = "IsWalking"; 
+    private string Bool_Dead = "IsDead";
+    private string Trigger_Attack = "IsAttacking";
+    [Header("Physic")]
     Rigidbody2D rb;
     Collider2D col;
-
-    Stat Health;
-    Stat Speed;
-    [SerializeField] float health;
-    [SerializeField] float moveSpeed;
+    [SerializeField] float knockbackForce = 10;
+    [SerializeField] Transform groundCheck;
+    [SerializeField] LayerMask groundLayer;
+    
     public Transform rotatePoint;
     public enum State
     {
@@ -37,23 +52,26 @@ public class Player : Singleton<Player>
         }
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
+        base.Awake();
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
         anim = GetComponent<Animator>();
 
-        Health = new Stat(health);
-        Speed = new Stat(moveSpeed);
+        
         currentState = State.WALKING;
 
-        anim.SetFloat(Float_HP, Health.CurrentStat);
     }
-    
+    private bool IsGrounded()
+    {
+        return Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
+    }
     // Update is called once per frame
     void Update()
     {
-        switch(currentState)
+        switch(CurrentState)
         {
             case State.WALKING:
                 Move();
@@ -61,12 +79,22 @@ public class Player : Singleton<Player>
             case State.SWORDPLANTED:
                 Rotate();
                 break;
+            case State.AIRBORNE:
+                Airborne();
+                break;
+            case State.DEATH:
+                Dead();
+                break;
         }
             
     }
+    void Airborne()
+    {
+        rb.AddRelativeForceX(1f * 100f, ForceMode2D.Force);
+    }
     void Rotate()
     {
-
+        rb.gravityScale = 0;
         Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         mousePosition.z = 0;
 
@@ -77,21 +105,44 @@ public class Player : Singleton<Player>
     }
     void Move()
     {
-        rb.MovePosition(rb.position + new Vector2(1, 0) * moveSpeed * Time.fixedDeltaTime);
+        rb.gravityScale = 5f;
+        rb.MovePosition(rb.position + new Vector2(1, 0) *Speed.CurrentStat * Time.fixedDeltaTime);
         anim.SetBool(Bool_Walk, true);
+        transform.rotation = Quaternion.Euler(0, 0, 0);
     }
     void Dead()
     {
-        currentState = State.DEATH;
+        //Stop game
+        Time.timeScale = 0;
+        
+        anim.SetBool(Bool_Dead, true);
+        Sword.instance.gameObject.SetActive(false);
         //Show Game Over or something
+        Debug.Log("Game Over");
     }
-    public void TakeDamage(float damage)
+    public void Knockback(Transform source)
     {
-        Health.UpdateStat(-1 * damage);
-        anim.SetFloat(Float_HP, Health.CurrentStat);
-        if(Health.CurrentStat == 0)
+        Vector2 knockbackDirection = (rb.position - (Vector2)source.position).normalized;
+        knockbackDirection = new Vector2(knockbackDirection.x, 1.5f);
+        Debug.Log("Player hit by enemy");
+        rb.AddForce(knockbackDirection * knockbackForce * 1000, ForceMode2D.Force);
+        Debug.DrawRay (transform.position, knockbackDirection, Color.red, 0f, true);
+
+    }
+    public void TakeDamage(float damage, Transform dealer)
+    {
+        base.TakeDamage(damage);
+        
+        Debug.Log($"Current HP: {Health.CurrentStat}");
+        if(Health.CurrentStat > 0)
         {
-            Dead();
+            Knockback(dealer);
+            anim.SetTrigger(Trigger_Attack);
+        }
+        else
+        {
+            CurrentState = State.DEATH;
+           
         }
     }
 }

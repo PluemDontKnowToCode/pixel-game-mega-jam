@@ -21,7 +21,7 @@ public class Stat
         {
             _stat = _maxStat;
         }
-        else if(newValue < 0)
+        else if(newValue <= 0)
         {
             _stat = 0;
         }
