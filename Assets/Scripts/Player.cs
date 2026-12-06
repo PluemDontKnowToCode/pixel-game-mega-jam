@@ -27,8 +27,30 @@ public class Player : CharacterClass
     [SerializeField] float knockbackForce = 10;
     [SerializeField] Transform groundCheck;
     [SerializeField] LayerMask groundLayer;
-    
-    public Transform rotatePoint;
+    [SerializeField] float minRadius = 0.5f;
+    [SerializeField] float maxReach = 6f;
+
+    [Header("Swing physics")]
+    [SerializeField] float damping = 0.15f;
+    [SerializeField] float inputAngularAccel = 6f;
+    [SerializeField] float maxAngularSpeed = 15f;
+    [SerializeField] float releaseBoost = 1f;
+    [SerializeField, Range(0f, 1f)] float bounce = 0.3f;
+    [SerializeField] float minAirTime = 0.15f;
+    [Header("Body rotation")]
+    [SerializeField] float uprightSpeed = 360f;
+    [SerializeField] bool mouseSwing = true;
+    [SerializeField] float mouseSpring = 20f;
+    [SerializeField] float mouseDamping = 3f;
+    [SerializeField] float maxMouseAccel = 20f;
+    Vector2 pivot;
+    Vector2 rVec;
+    float radius;
+    float omega;
+    float inputDir;
+    float airTime;
+    float plantRotZ;
+    float swungAngle;
     public enum State
     {
         IDLE,
@@ -38,7 +60,7 @@ public class Player : CharacterClass
         DEATH
     }
     State currentState;
-    
+    Vector2 mouseWorld;
     public State CurrentState
     {
         get
@@ -71,16 +93,14 @@ public class Player : CharacterClass
     // Update is called once per frame
     void Update()
     {
+        if (Camera.main != null)
+            mouseWorld = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         switch(CurrentState)
         {
-            case State.WALKING:
-                Move();
-                break;
-            case State.SWORDPLANTED:
-                Rotate();
-                break;
             case State.AIRBORNE:
-                Airborne();
+                airTime += Time.deltaTime;
+                if (airTime > minAirTime && IsGrounded())
+                    CurrentState = State.WALKING;
                 break;
             case State.DEATH:
                 Dead();
@@ -88,20 +108,101 @@ public class Player : CharacterClass
         }
             
     }
-    void Airborne()
+    void FixedUpdate()
     {
-        rb.AddRelativeForceX(1f * 100f, ForceMode2D.Force);
+        switch(CurrentState)
+        {
+            case State.WALKING:
+                Move();
+                break;
+            case State.SWORDPLANTED:
+                Swing();
+                break;
+            case State.AIRBORNE:
+                rb.MoveRotation(Mathf.MoveTowardsAngle(rb.rotation, 0f, uprightSpeed * Time.fixedDeltaTime));
+                break;
+        }
     }
-    void Rotate()
+    void Swing()
     {
-        rb.gravityScale = 0;
-        Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        mousePosition.z = 0;
+        float dt = Time.fixedDeltaTime;
+        rb.gravityScale = 0f;
+        Vector2 g = Physics2D.gravity * 5f;
+        float alpha = (rVec.x * g.y - rVec.y * g.x) / (radius * radius);
 
-        Vector3 direction = mousePosition - rotatePoint.position;
-        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        alpha += -inputDir * inputAngularAccel;
+        if (mouseSwing)
+        {
+            Vector2 toMouse = mouseWorld - pivot;
+            if (toMouse.sqrMagnitude > 0.04f)
+            {
+                float diff = Vector2.SignedAngle(rVec, toMouse) * Mathf.Deg2Rad;
+                float pull = Mathf.Clamp(mouseSpring * diff - mouseDamping * omega, -maxMouseAccel, maxMouseAccel);
+                alpha += pull;
+            }
+        }
+        omega += alpha * dt;
+        omega *= 1f / (1f + damping * dt);
+        omega = Mathf.Clamp(omega, -maxAngularSpeed, maxAngularSpeed);
 
-        rotatePoint.rotation = Quaternion.Euler(0,0, angle + 90);
+        float a = omega * dt;
+        float cos = Mathf.Cos(a), sin = Mathf.Sin(a);
+        Vector2 newR = new Vector2(
+            rVec.x * cos - rVec.y * sin,
+            rVec.x * sin + rVec.y * cos)
+            .normalized * radius;
+
+        if (Physics2D.Linecast(pivot + rVec, pivot + newR, groundLayer))
+        {
+            omega = -omega * bounce;
+        }
+        else
+        {
+            rVec = newR;
+            rb.MovePosition(pivot + rVec);
+            swungAngle += a;
+        }
+        rb.MoveRotation(plantRotZ + swungAngle * Mathf.Rad2Deg);
+    }
+    public bool PlantSword(Vector2 pivotPoint)
+    {
+        if (CurrentState == State.DEATH || CurrentState == State.SWORDPLANTED) return false;
+
+        Vector2 r = rb.position - pivotPoint;
+        float dist = r.magnitude;
+        if (dist < minRadius || dist > maxReach) return false;
+
+        pivot = pivotPoint;
+        rVec = r;
+        radius = dist;
+        plantRotZ = rb.rotation;
+        swungAngle = 0f;    
+
+        Vector2 v = CurrentState == State.WALKING
+            ? new Vector2(Speed.CurrentStat, 0f)
+            : rb.linearVelocity;
+
+        omega = (rVec.x * v.y - rVec.y * v.x) / (radius * radius);
+        omega = Mathf.Clamp(omega, -maxAngularSpeed, maxAngularSpeed);
+
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+        rb.bodyType = RigidbodyType2D.Kinematic;
+        CurrentState = State.SWORDPLANTED;
+        return true;
+    }
+    public void ReleaseSword()
+    {
+        if (CurrentState != State.SWORDPLANTED) return;
+
+        Vector2 v = omega * new Vector2(-rVec.y, rVec.x) * releaseBoost;
+
+        rb.bodyType = RigidbodyType2D.Dynamic;
+        rb.gravityScale = 5f;
+        rb.linearVelocity = v;
+
+        airTime = 0f;
+        CurrentState = State.AIRBORNE;
     }
     void Move()
     {

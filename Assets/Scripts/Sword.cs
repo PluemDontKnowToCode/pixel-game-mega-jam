@@ -15,46 +15,38 @@ public class Sword : Singleton<Sword>
     public bool isClicked = false;
     public bool ground;
     public Vector3 lockPos;
-    // Update is called once per frame
+    Quaternion rotOffset = Quaternion.identity;
     void Update()
     {
-        if(Input.GetMouseButtonDown(0))
+        Player player = Player.instance;
+        bool planted = player.CurrentState == Player.State.SWORDPLANTED;
+
+        if (Input.GetMouseButtonDown(0))
         {
-            Debug.Log("Held");
-            isClicked = !isClicked;
-            lockPos = groundCheck.position;
+            if (planted)
+            {
+                player.ReleaseSword();
+            }
+            else if (IsGrounded())
+            {
+                lockPos = groundCheck.position;
+                player.PlantSword(lockPos);
+            }
+            else
+            {
+                // Attack
+            }
         }
 
-        if(isClicked && IsGrounded())
-        {
-            //Plant Sword On Ground
-            Debug.Log("Touch Ground");
-            Player.instance.CurrentState = Player.State.SWORDPLANTED;
-            Player.instance.rotatePoint.position = lockPos;
-            Player.instance.transform.parent = Player.instance.rotatePoint;
-        }
-        else if(isClicked && !IsGrounded())
-        {
-            //Attack
-        }
-        else if(!isClicked && Player.instance.CurrentState == Player.State.SWORDPLANTED)
-        {
-            Player.instance.CurrentState = Player.State.AIRBORNE;
-
-        }
-        else
-        {
-            Player.instance.transform.SetParent(null);
-            Player.instance.CurrentState = Player.State.WALKING;
-            Rotate();
-        }
-    }
-    void Rotate()
-    {
         Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        mousePosition.z = 0;
+        AimAt(mousePosition);
+        
+    }
+    void AimAt(Vector3 target)
+    {
+        target.z = 0;
 
-        Vector3 direction = mousePosition - transform.position;
+        Vector3 direction = target - transform.position;
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
 
         transform.rotation = Quaternion.Euler(0,0, angle + 90);
