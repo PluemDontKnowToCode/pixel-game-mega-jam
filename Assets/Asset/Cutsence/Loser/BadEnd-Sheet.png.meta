@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 9f794187beaa07d40b6d0d89bd49987e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4849462459169352572
+    second: BadEnd-Sheet_0
+  - first:
+      213: 7208445612286393843
+    second: BadEnd-Sheet_1
+  - first:
+      213: -3227921872936383705
+    second: BadEnd-Sheet_2
+  - first:
+      213: -3632870839976631295
+    second: BadEnd-Sheet_3
+  - first:
+      213: -8533120219939440677
+    second: BadEnd-Sheet_4
+  - first:
+      213: -6894960557184299705
+    second: BadEnd-Sheet_5
+  - first:
+      213: -4601651572144499923
+    second: BadEnd-Sheet_6
+  - first:
+      213: 727181676922614070
+    second: BadEnd-Sheet_7
+  - first:
+      213: -6621420219134374385
+    second: BadEnd-Sheet_8
+  - first:
+      213: -5376099035508451657
+    second: BadEnd-Sheet_9
+  - first:
+      213: -3945085764960830434
+    second: BadEnd-Sheet_10
+  - first:
+      213: 4702116742924712078
+    second: BadEnd-Sheet_11
+  - first:
+      213: -2664993394017857872
+    second: BadEnd-Sheet_12
+  - first:
+      213: 4417899810591009271
+    second: BadEnd-Sheet_13
+  - first:
+      213: 3996576434146885345
+    second: BadEnd-Sheet_14
+  - first:
+      213: -750373032969421572
+    second: BadEnd-Sheet_15
+  - first:
+      213: -1391730587871476157
+    second: BadEnd-Sheet_16
+  - first:
+      213: 5083727183171211434
+    second: BadEnd-Sheet_17
+  - first:
+      213: 6681327402649576055
+    second: BadEnd-Sheet_18
+  - first:
+      213: -2409761570680955182
+    second: BadEnd-Sheet_19
+  - first:
+      213: 3182992305763779253
+    second: BadEnd-Sheet_20
+  - first:
+      213: -5070955728276452354
+    second: BadEnd-Sheet_21
+  - first:
+      213: 6155149163820706161
+    second: BadEnd-Sheet_22
+  - first:
+      213: -6104631449159922676
+    second: BadEnd-Sheet_23
+  - first:
+      213: 2932764426653852669
+    second: BadEnd-Sheet_24
+  - first:
+      213: 7496321344495563271
+    second: BadEnd-Sheet_25
+  - first:
+      213: -8397683114351197349
+    second: BadEnd-Sheet_26
+  - first:
+      213: -8621633161202626444
+    second: BadEnd-Sheet_27
+  - first:
+      213: -1446440624126404219
+    second: BadEnd-Sheet_28
+  - first:
+      213: 5363135960524921527
+    second: BadEnd-Sheet_29
+  - first:
+      213: -5597239395839364322
+    second: BadEnd-Sheet_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BadEnd-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 13594
+        width: 649
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4845e91469f33bcb0800000000000000
+      internalID: -4849462459169352572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 12799
+        width: 73
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdbd07a71b890460800000000000000
+      internalID: 7208445612286393843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 12791
+        width: 141
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc9e8a82e1433d0800000000000000
+      internalID: -3227921872936383705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 12626
+        width: 199
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10461540833759dc0800000000000000
+      internalID: -3632870839976631295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 11446
+        width: 426
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd77ec0de54449980800000000000000
+      internalID: -8533120219939440677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 10354
+        width: 1135
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d43b087ed2050a0800000000000000
+      internalID: -6894960557184299705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 9292
+        width: 267
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2395369646a320c0800000000000000
+      internalID: -4601651572144499923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 9289
+        width: 575
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6313524e1e7771a00800000000000000
+      internalID: 727181676922614070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 8397
+        width: 211
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e08e9746dfb14a0800000000000000
+      internalID: -6621420219134374385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 7130
+        width: 240
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6d23739624465b0800000000000000
+      internalID: -5376099035508451657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 7249
+        width: 368
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c3f03166d3049c0800000000000000
+      internalID: -3945085764960830434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 7129
+        width: 266
+        height: 379
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88b17ac346414140800000000000000
+      internalID: 4702116742924712078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 5514
+        width: 816
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be8dccb0aa040bd0800000000000000
+      internalID: -2664993394017857872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 4431
+        width: 437
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9ea8f78788f4d30800000000000000
+      internalID: 4417899810591009271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 4451
+        width: 243
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eeb5039711b67730800000000000000
+      internalID: 3996576434146885345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 3798
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc33d0c3b32695f0800000000000000
+      internalID: -750373032969421572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 3488
+        width: 220
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34600ee67649face0800000000000000
+      internalID: -1391730587871476157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 3714
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0dae730f60d8640800000000000000
+      internalID: 5083727183171211434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 3403
+        width: 410
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772e20f9fd7d8bc50800000000000000
+      internalID: 6681327402649576055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 3688
+        width: 27
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de9c227e9ece8ed0800000000000000
+      internalID: -2409761570680955182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 3677
+        width: 52
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b20adb43a24c2c20800000000000000
+      internalID: 3182992305763779253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 3454
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb8958d1a850a9b0800000000000000
+      internalID: -5070955728276452354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 3420
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17963199d8b7b6550800000000000000
+      internalID: 6155149163820706161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 2275
+        width: 973
+        height: 507
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c052c6a0ef74ba0800000000000000
+      internalID: -6104631449159922676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1233
+        width: 563
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3ea9425b543b820800000000000000
+      internalID: 2932764426653852669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1248
+        width: 385
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70236dcab88480860800000000000000
+      internalID: 7496321344495563271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1607
+        width: 116
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b530dc843bf657b80800000000000000
+      internalID: -8397683114351197349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 407
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4701acab15ec95880800000000000000
+      internalID: -8621633161202626444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 420
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589504a7ae53debe0800000000000000
+      internalID: -1446440624126404219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 444
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba1631bdbfad6a40800000000000000
+      internalID: 5363135960524921527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BadEnd-Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 386
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e133c28cc6c9252b0800000000000000
+      internalID: -5597239395839364322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BadEnd-Sheet_0: -4849462459169352572
+      BadEnd-Sheet_1: 7208445612286393843
+      BadEnd-Sheet_10: -3945085764960830434
+      BadEnd-Sheet_11: 4702116742924712078
+      BadEnd-Sheet_12: -2664993394017857872
+      BadEnd-Sheet_13: 4417899810591009271
+      BadEnd-Sheet_14: 3996576434146885345
+      BadEnd-Sheet_15: -750373032969421572
+      BadEnd-Sheet_16: -1391730587871476157
+      BadEnd-Sheet_17: 5083727183171211434
+      BadEnd-Sheet_18: 6681327402649576055
+      BadEnd-Sheet_19: -2409761570680955182
+      BadEnd-Sheet_2: -3227921872936383705
+      BadEnd-Sheet_20: 3182992305763779253
+      BadEnd-Sheet_21: -5070955728276452354
+      BadEnd-Sheet_22: 6155149163820706161
+      BadEnd-Sheet_23: -6104631449159922676
+      BadEnd-Sheet_24: 2932764426653852669
+      BadEnd-Sheet_25: 7496321344495563271
+      BadEnd-Sheet_26: -8397683114351197349
+      BadEnd-Sheet_27: -8621633161202626444
+      BadEnd-Sheet_28: -1446440624126404219
+      BadEnd-Sheet_29: 5363135960524921527
+      BadEnd-Sheet_3: -3632870839976631295
+      BadEnd-Sheet_30: -5597239395839364322
+      BadEnd-Sheet_4: -8533120219939440677
+      BadEnd-Sheet_5: -6894960557184299705
+      BadEnd-Sheet_6: -4601651572144499923
+      BadEnd-Sheet_7: 727181676922614070
+      BadEnd-Sheet_8: -6621420219134374385
+      BadEnd-Sheet_9: -5376099035508451657
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

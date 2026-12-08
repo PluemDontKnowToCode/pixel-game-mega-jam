@@ -1,0 +1,824 @@
+fileFormatVersion: 2
+guid: bf7817f9622ec1a4cb59b26fa9a62ef0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5312079349966485926
+    second: GoodEnd-Sheet_0
+  - first:
+      213: -8124292305930428034
+    second: GoodEnd-Sheet_1
+  - first:
+      213: 5888503914108822554
+    second: GoodEnd-Sheet_2
+  - first:
+      213: 8492717107043277195
+    second: GoodEnd-Sheet_3
+  - first:
+      213: -5904053574701574799
+    second: GoodEnd-Sheet_4
+  - first:
+      213: 6731012567913981853
+    second: GoodEnd-Sheet_5
+  - first:
+      213: 3198871717994477774
+    second: GoodEnd-Sheet_6
+  - first:
+      213: -5994030987476571421
+    second: GoodEnd-Sheet_7
+  - first:
+      213: 5950449238477829004
+    second: GoodEnd-Sheet_8
+  - first:
+      213: -5230208920851508802
+    second: GoodEnd-Sheet_9
+  - first:
+      213: -7599014342435593417
+    second: GoodEnd-Sheet_10
+  - first:
+      213: 6291257163187495625
+    second: GoodEnd-Sheet_11
+  - first:
+      213: 2860285266141332745
+    second: GoodEnd-Sheet_12
+  - first:
+      213: -7292198789414347540
+    second: GoodEnd-Sheet_13
+  - first:
+      213: -3296125534374644260
+    second: GoodEnd-Sheet_14
+  - first:
+      213: -5738601621775882070
+    second: GoodEnd-Sheet_15
+  - first:
+      213: -4710259123081434176
+    second: GoodEnd-Sheet_16
+  - first:
+      213: 2654026485096009975
+    second: GoodEnd-Sheet_17
+  - first:
+      213: -5371711656287485942
+    second: GoodEnd-Sheet_18
+  - first:
+      213: -3504847268951925350
+    second: GoodEnd-Sheet_19
+  - first:
+      213: 1558277580566617364
+    second: GoodEnd-Sheet_20
+  - first:
+      213: -6697325851213324563
+    second: GoodEnd-Sheet_21
+  - first:
+      213: 7028580729322358902
+    second: GoodEnd-Sheet_22
+  - first:
+      213: 650726451067234115
+    second: GoodEnd-Sheet_23
+  - first:
+      213: -5121515763439433472
+    second: GoodEnd-Sheet_24
+  - first:
+      213: -6891184154981651891
+    second: GoodEnd-Sheet_25
+  - first:
+      213: 5935948123657408037
+    second: GoodEnd-Sheet_26
+  - first:
+      213: 48317987873668579
+    second: GoodEnd-Sheet_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 14622
+        width: 722
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b071360c48b940800000000000000
+      internalID: 5312079349966485926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 13898
+        width: 147
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71e39d2137b04f80800000000000000
+      internalID: -8124292305930428034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 13566
+        width: 590
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1424fa7c1b28b150800000000000000
+      internalID: 5888503914108822554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 13824
+        width: 155
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89923766313cd570800000000000000
+      internalID: 8492717107043277195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 13891
+        width: 197
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17599090e86901ea0800000000000000
+      internalID: -5904053574701574799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 13566
+        width: 126
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97e331a44c596d50800000000000000
+      internalID: 6731012567913981853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 13537
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8ba1111eca46c20800000000000000
+      internalID: 3198871717994477774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 12466
+        width: 997
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea66ca139ce0dca0800000000000000
+      internalID: -5994030987476571421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 11388
+        width: 982
+        height: 443
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83f6793e0e349250800000000000000
+      internalID: 5950449238477829004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 10310
+        width: 140
+        height: 362
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1119382b09a67b0800000000000000
+      internalID: -5230208920851508802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 10303
+        width: 354
+        height: 376
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733270487b0ea8690800000000000000
+      internalID: -7599014342435593417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 10613
+        width: 59
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c22c62be090f4750800000000000000
+      internalID: 6291257163187495625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 10525
+        width: 59
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90543ac8b46c1b720800000000000000
+      internalID: 2860285266141332745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 8834
+        width: 554
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec9c6536d7ecca90800000000000000
+      internalID: -7292198789414347540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 7785
+        width: 170
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd531844a4fc142d0800000000000000
+      internalID: -3296125534374644260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 7785
+        width: 110
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8619aba346c50b0800000000000000
+      internalID: -5738601621775882070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 7785
+        width: 214
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb20b8984cc1aeb0800000000000000
+      internalID: -4710259123081434176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 6774
+        width: 147
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f050acc60ff4d420800000000000000
+      internalID: 2654026485096009975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 6685
+        width: 169
+        height: 354
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00c82b85b8d375b0800000000000000
+      internalID: -5371711656287485942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 6656
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d5f167af74c5fc0800000000000000
+      internalID: -3504847268951925350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 5593
+        width: 407
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dd023143d10a510800000000000000
+      internalID: 1558277580566617364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 4352
+        width: 428
+        height: 546
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee936d4f915e03a0800000000000000
+      internalID: -6697325851213324563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 3274
+        width: 361
+        height: 546
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6784a6e2fe88a8160800000000000000
+      internalID: 7028580729322358902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 2196
+        width: 764
+        height: 547
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34720d17248d70900800000000000000
+      internalID: 650726451067234115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1112
+        width: 384
+        height: 545
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00901a05c88bce8b0800000000000000
+      internalID: -5121515763439433472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1111
+        width: 369
+        height: 546
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4aa488a5889d50a0800000000000000
+      internalID: -6891184154981651891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GoodEnd-Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 48
+        width: 202
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e0fb35e59b06250800000000000000
+      internalID: 5935948123657408037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2eab9d5604940be4785e36c127980417
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GoodEnd-Sheet_0: 5312079349966485926
+      GoodEnd-Sheet_1: -8124292305930428034
+      GoodEnd-Sheet_10: -7599014342435593417
+      GoodEnd-Sheet_11: 6291257163187495625
+      GoodEnd-Sheet_12: 2860285266141332745
+      GoodEnd-Sheet_13: -7292198789414347540
+      GoodEnd-Sheet_14: -3296125534374644260
+      GoodEnd-Sheet_15: -5738601621775882070
+      GoodEnd-Sheet_16: -4710259123081434176
+      GoodEnd-Sheet_17: 2654026485096009975
+      GoodEnd-Sheet_18: -5371711656287485942
+      GoodEnd-Sheet_19: -3504847268951925350
+      GoodEnd-Sheet_2: 5888503914108822554
+      GoodEnd-Sheet_20: 1558277580566617364
+      GoodEnd-Sheet_21: -6697325851213324563
+      GoodEnd-Sheet_22: 7028580729322358902
+      GoodEnd-Sheet_23: 650726451067234115
+      GoodEnd-Sheet_24: -5121515763439433472
+      GoodEnd-Sheet_25: -6891184154981651891
+      GoodEnd-Sheet_26: 5935948123657408037
+      GoodEnd-Sheet_3: 8492717107043277195
+      GoodEnd-Sheet_4: -5904053574701574799
+      GoodEnd-Sheet_5: 6731012567913981853
+      GoodEnd-Sheet_6: 3198871717994477774
+      GoodEnd-Sheet_7: -5994030987476571421
+      GoodEnd-Sheet_8: 5950449238477829004
+      GoodEnd-Sheet_9: -5230208920851508802
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
