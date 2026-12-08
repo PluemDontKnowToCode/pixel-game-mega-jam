@@ -7,6 +7,8 @@ public class Sword : Singleton<Sword>
 {
     public LayerMask groundLayer;
     public Transform groundCheck;
+    
+    [SerializeField] float plantedCooldown = 0f; 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -20,8 +22,13 @@ public class Sword : Singleton<Sword>
     {
         Player player = Player.instance;
         bool planted = player.CurrentState == Player.State.SWORDPLANTED;
+        
+        Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        AimAt(mousePosition);
 
-        if (Input.GetMouseButtonDown(0))
+        plantedCooldown +=  Time.deltaTime;
+
+        if (Input.GetMouseButtonDown(1))
         {
             if (planted)
             {
@@ -29,17 +36,19 @@ public class Sword : Singleton<Sword>
             }
             else if (IsGrounded())
             {
-                lockPos = groundCheck.position;
-                player.PlantSword(lockPos);
-            }
-            else
-            {
-                // Attack
+                if(plantedCooldown > 2f)
+                {
+                    lockPos = groundCheck.position;
+                    player.PlantSword(lockPos);
+                    plantedCooldown = 0;
+                }
             }
         }
+        else if(Input.GetMouseButtonDown(0))
+        {
+            //Attack
+        }
 
-        Vector3 mousePosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-        AimAt(mousePosition);
         
     }
     void AimAt(Vector3 target)
@@ -54,6 +63,13 @@ public class Sword : Singleton<Sword>
     private bool IsGrounded()
     {
         return Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
+    }
+
+
+    public void Attack()
+    {
+        //check touch enemy
+        //attack enemy
     }
     void OnTriggerEnter2D(Collider2D other)
     {
