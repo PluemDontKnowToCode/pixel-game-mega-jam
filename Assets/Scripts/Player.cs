@@ -1,4 +1,6 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 //Just a charactor who look forward only
 public class Player : CharacterClass
 {
@@ -213,13 +215,19 @@ public class Player : CharacterClass
     }
     void Dead()
     {
-        //Stop game
-        Time.timeScale = 0;
         
         anim.SetBool(Bool_Dead, true);
         Sword.instance.gameObject.SetActive(false);
         //Show Game Over or something
         Debug.Log("Game Over");
+        
+        //Stop game
+        StartCoroutine(ToLoseScene());
+    }
+    IEnumerator ToLoseScene()
+    {
+        yield return new WaitForSeconds(2f);
+        SceneManager.LoadScene(3);
     }
     public void Knockback(Transform source)
     {
